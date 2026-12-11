@@ -100,4 +100,4 @@ Formula: `(2 x CPU_cores) + 1`
 ## Links
 
 - [Gunicorn Docs](https://docs.gunicorn.org/)
-- [Settings Reference](https://docs.gunicorn.org/en/stable/settings.html)
+- [Settings Reference](https://gunicorn.org/reference/settings/)
